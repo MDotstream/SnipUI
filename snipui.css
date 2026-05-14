@@ -1,0 +1,86 @@
+@import url(https://unpkg.com/@highlightjs/cdn-assets/styles/github-dark.min.css);
+
+.snipui {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* ---------------- HEADER ---------------- */
+.snipui-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+}
+
+.snipui-lang {
+  font-size: 12px;
+  color: #8b949e;
+  letter-spacing: 1px;
+}
+
+/* ---------------- COPY BUTTON ---------------- */
+.snipui-copy {
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.15s ease;
+}
+
+.snipui-copy:hover {
+  background: #21262d;
+}
+
+.snipui-copy svg {
+  width: 16px;
+  height: 16px;
+  fill: #c9d1d9;
+}
+
+/* ---------------- CODE BLOCK ---------------- */
+.snipui pre {
+  margin: 0;
+  padding: 12px;
+  overflow-x: auto;
+  white-space: pre;
+  color: #c9d1d9;
+  background: transparent;
+}
+
+/* ---------------- SCROLLBAR (DISCRÈTE) ---------------- */
+.snipui pre::-webkit-scrollbar {
+  height: 6px;
+}
+
+.snipui pre::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.snipui pre::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.snipui pre::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+/* Firefox scrollbar */
+.snipui pre {
+  scrollbar-width: thin;
+  scrollbar-color: #30363d transparent;
+}
